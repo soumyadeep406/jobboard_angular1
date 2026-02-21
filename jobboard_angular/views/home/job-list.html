@@ -1,0 +1,46 @@
+<h3 class="job-list-title">Job Listings</h3>
+
+<div class="job-card"
+     ng-repeat="j in jobs"
+     ng-click="selectJob(j)"
+     ng-class="{'active-job': selectedJob && selectedJob.job_id === j.job_id}">
+
+    <div class="job-title">
+        {{j.title}}
+    </div>
+
+    <div class="job-meta">
+        📍 {{j.location}}
+    </div>
+
+    <div class="job-meta">
+        🗓 Posted on {{j.posted_at | date:'mediumDate'}}
+    </div>
+
+</div>
+
+<p ng-if="jobs.length == 0" class="no-jobs">
+    No jobs found
+</p>
+
+
+<!-- ===== PAGINATION ===== -->
+<div class="pagination-container" ng-if="totalPages > 1">
+
+    <button 
+        ng-click="prevPage()" 
+        ng-disabled="currentPage == 1">
+        Previous
+    </button>
+
+    <span>
+        Page {{currentPage}} of {{totalPages}}
+    </span>
+
+    <button 
+        ng-click="nextPage()" 
+        ng-disabled="currentPage == totalPages">
+        Next
+    </button>
+
+</div>

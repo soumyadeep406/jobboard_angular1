@@ -1,0 +1,30 @@
+<div class="container" style="margin-top:40px">
+
+  <h2>Saved Jobs</h2>
+
+ 
+
+  <!-- Same UI as Home -->
+  <div class="job-list">
+    <div class="job-card"
+         ng-repeat="job in savedJobs"
+         ng-click="selectJob(job)">
+
+      <h4>{{job.title}}</h4>
+      <p>📍 {{job.location}}</p>
+<small>🕒 Posted on {{job.posted_at}}</small>ll>
+
+    </div>
+  </div>
+
+  <!-- Empty State -->
+  <div ng-if="savedJobs.length == 0"
+       style="padding:20px; background:#f1f5f9; border-radius:8px; color:#64748b;">
+    No saved jobs yet.
+  </div>
+</div>
+ <div style="margin-bottom:20px;">
+    <a href="#!/jobseeker-dashboard" class="btn btn-secondary">
+      ← Back to Dashboard
+    </a>
+  </div>

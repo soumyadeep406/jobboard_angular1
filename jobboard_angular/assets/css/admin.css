@@ -1,0 +1,70 @@
+/* ===== Admin Base ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef1f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== Admin Header ===== */
+.admin-header {
+    background: #1f2933;
+    color: #fff;
+    padding: 15px 20px;
+    font-size: 18px;
+}
+
+/* ===== Admin Menu ===== */
+.admin-menu {
+    background: #111827;
+    padding: 10px;
+}
+
+.admin-menu a {
+    color: #ccc;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+.admin-menu a:hover {
+    color: #fff;
+}
+
+/* ===== Admin Content ===== */
+.admin-content {
+    padding: 20px;
+}
+
+/* ===== Tables ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #2563eb;
+    color: #fff;
+}
+
+/* ===== Buttons ===== */
+.btn-approve {
+    background: #28a745;
+}
+
+.btn-block {
+    background: #dc3545;
+}
+
+.btn-approve:hover {
+    background: #218838;
+}
+
+.btn-block:hover {
+    background: #c82333;
+}

@@ -1,0 +1,17 @@
+<div ng-if="selectedJob">
+
+    <h2>{{selectedJob.title}}</h2>
+    <p><strong>Location:</strong> {{selectedJob.location}}</p>
+    <p><strong>Description:</strong></p>
+    <p>{{selectedJob.description}}</p>
+
+    <button ng-if="userRole === 'job_seeker'" ng-click="applyJob()">
+    Apply Now
+</button>
+<button ng-if="userRole === 'job_seeker'" ng-click="saveJob(selectedJob.job_id)">
+    Save Job
+</button>
+
+</div>
+
+<p ng-if="!selectedJob">Select a job to see details</p>

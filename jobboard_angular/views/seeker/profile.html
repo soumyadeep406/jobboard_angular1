@@ -1,0 +1,42 @@
+<div class="profile-wrapper">
+
+    <div class="profile-card">
+
+        <h2 class="profile-title">Your Profile</h2>
+
+        <!-- NAME -->
+        <div class="profile-field">
+            <label>Full Name</label>
+            <input type="text"
+                   ng-model="profile.name"
+                   class="netflix-input"
+                   placeholder="Enter your name">
+        </div>
+
+        <!-- EMAIL (Read Only) -->
+        <div class="profile-field">
+            <label>Email Address</label>
+            <input type="email"
+                   ng-model="profile.email"
+                   class="netflix-input"
+                   readonly>
+        </div>
+
+        <!-- PHONE -->
+        <div class="profile-field">
+            <label>Phone Number</label>
+            <input type="text"
+                   ng-model="profile.phone"
+                   class="netflix-input"
+                   placeholder="Enter your phone number">
+        </div>
+
+        <!-- UPDATE BUTTON -->
+        <button class="btn-update" ng-click="updateProfile()">
+            Update Profile
+        </button>
+
+    </div>
+
+</div>
+<a href="#!/seeker-dashboard" class="btn btn-secondary mt-3">Back to Dashboard</a>

@@ -1,0 +1,30 @@
+<div ng-include="'views/admin/admin-header.html'"></div>
+<h2>All Jobs</h2>
+<table border="1" width="100%">
+<tr>
+    <th>Title</th>
+    <th>Location</th>
+    <th>Status</th>
+</tr>
+
+<tr ng-repeat="j in (jobs | limitTo: itemsPerPage : (currentPage-1)*itemsPerPage)">
+    <td>{{j.title}}</td>
+    <td>{{j.location}}</td>
+    <td>{{j.status}}</td>
+</tr>
+</table>
+<div class="pagination-container" ng-if="jobs.length">
+    <button ng-click="prevPage(jobs)"
+            ng-disabled="currentPage == 1">
+        Prev
+    </button>
+
+    <span style="color:#aaa; margin: 0 10px;">
+        Page {{currentPage}} of {{pageCount(jobs)}}
+    </span>
+
+    <button ng-click="nextPage(jobs)"
+            ng-disabled="currentPage >= pageCount(jobs)">
+        Next
+    </button>
+</div>

@@ -1,0 +1,93 @@
+<div ng-include="'views/admin/admin-header.html'"></div>
+
+<h2 class="admin-title">Recruiter Approvals</h2>
+
+<div class="admin-table-wrapper">
+
+    <table class="admin-table">
+
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Status</th>
+                <th style="text-align:center;">Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr ng-repeat="r in recruiters.slice((currentPage-1)*itemsPerPage, currentPage*itemsPerPage)">
+
+                <td>{{r.name}}</td>
+
+                <td class="email-cell">
+                    {{r.email}}
+                </td>
+
+                <!-- STATUS BADGE -->
+                <td>
+                    <span class="status-badge"
+                          ng-class="{
+                              'status-pending': r.status=='pending',
+                              'status-approved': r.status=='approved',
+                              'status-rejected': r.status=='rejected'
+                          }">
+                        {{r.status}}
+                    </span>
+                </td>
+
+                <!-- ACTION BUTTONS -->
+                <td style="text-align:center;">
+
+                    <button 
+                        ng-if="r.status=='pending'" 
+                        ng-click="approveRecruiter(r.user_id)"
+                        class="btn-approve">
+                        Approve
+                    </button>
+
+                    <button 
+                        ng-if="r.status=='pending'" 
+                        ng-click="rejectRecruiter(r.user_id)"
+                        class="btn-reject">
+                        Reject
+                    </button>
+
+                    <span ng-if="r.status!='pending'" class="action-complete">
+                        Action Completed
+                    </span>
+
+                </td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+    <!-- EMPTY STATE -->
+    <div ng-if="recruiters.length == 0" class="empty-state">
+        No recruiter requests at the moment.
+    </div>
+
+    <!-- PAGINATION -->
+    <div class="pagination-container" ng-if="recruiters.length">
+
+        <button ng-click="prevPage(recruiters)"
+                ng-disabled="currentPage == 1">
+            Prev
+        </button>
+
+        <span style="color:#aaa; margin: 0 10px;">
+            Page {{currentPage}} of {{pageCount(recruiters)}}
+        </span>
+
+        <button ng-click="nextPage(recruiters)"
+                ng-disabled="currentPage >= pageCount(recruiters)">
+            Next
+        </button>
+
+    </div>
+
+</div>

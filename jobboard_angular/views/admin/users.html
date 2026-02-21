@@ -1,0 +1,40 @@
+<div ng-include="'views/admin/admin-header.html'"></div>
+<h2>All Users</h2>
+<table border="1" width="100%">
+<tr>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Role</th>
+    <th>Status</th>
+    <th>Action</th>
+</tr>
+
+<tr ng-repeat="u in (users | limitTo: itemsPerPage : (currentPage-1)*itemsPerPage)">
+    <td>{{u.name}}</td>
+    <td>{{u.email}}</td>
+   <td>
+    <span class="role-badge role-{{u.role}}">
+        {{u.role.replace('_', ' ')}}
+    </span>
+</td>
+    <td>{{u.status}}</td>
+    <td>
+        <button ng-if="u.status!='blocked'" ng-click="blockUser(u.user_id)">Block</button>
+    </td>
+</tr>
+</table>
+<div class="pagination-container" ng-if="users.length">
+    <button ng-click="prevPage(users)"
+            ng-disabled="currentPage == 1">
+        Prev
+    </button>
+
+    <span style="color:#aaa; margin: 0 10px;">
+        Page {{currentPage}} of {{pageCount(users)}}
+    </span>
+
+    <button ng-click="nextPage(users)"
+            ng-disabled="currentPage >= pageCount(users)">
+        Next
+    </button>
+</div>

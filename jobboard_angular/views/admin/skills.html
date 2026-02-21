@@ -1,0 +1,28 @@
+<div ng-include="'views/admin/admin-header.html'"></div>
+<h2>Skills Management</h2>
+<input ng-model="newSkill" placeholder="New Skill">
+<button ng-click="addSkill()">Add</button>
+
+<hr>
+
+<ul>
+    <li ng-repeat="s in (skills | limitTo: itemsPerPage : (currentPage-1)*itemsPerPage)">
+        {{s.skill_name}}
+    </li>
+</ul>
+
+<div class="pagination-container" ng-if="skills.length">
+    <button ng-click="prevPage(skills)"
+            ng-disabled="currentPage == 1">
+        Prev
+    </button>
+
+    <span style="color:#aaa; margin: 0 10px;">
+        Page {{currentPage}} of {{pageCount(skills)}}
+    </span>
+
+    <button ng-click="nextPage(skills)"
+            ng-disabled="currentPage >= pageCount(skills)">
+        Next
+    </button>
+</div>

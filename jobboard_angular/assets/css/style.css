@@ -1,0 +1,435 @@
+/* ===== Global ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f6f9;
+    color: #333;
+}
+
+h1, h2, h3 {
+    margin: 10px 0;
+}
+
+a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+button {
+    padding: 8px 14px;
+    background: #e50914;
+    border: none;
+    color: #fefafa;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background: #b30027;
+}
+
+input, textarea, select {
+    padding: 8px;
+    width: 100%;
+    margin: 6px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* ===== Search Bar ===== */
+.search-bar {
+    background: #fff;
+    padding: 15px;
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* ===== Job Layout ===== */
+.job-container {
+    display: flex;
+    height: calc(100vh - 70px);
+}
+
+.job-list {
+    width: 40%;
+    background: #fff;
+    border-right: 1px solid #ddd;
+    overflow-y: auto;
+}
+
+.job-card {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.job-card:hover {
+    background: #f1f1f1;
+}
+
+.job-detail {
+    width: 60%;
+    padding: 20px;
+    overflow-y: auto;
+    background: #fafafa;
+}
+
+
+/* APPROVE BUTTON */
+.btn-approve{
+    background-color: #16a34a;   /* modern green */
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-approve:hover{
+    background-color: #15803d;
+    transform: scale(1.05);
+}
+
+/* ===== Role Badges ===== */
+.role-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+    color: #fff;
+}
+
+/* recruiter */
+.role-recruiter {
+    background: linear-gradient(135deg, #2563eb, #3b82f6); /* blue */
+}
+
+/* job_seeker */
+.role-job_seeker {
+    background: linear-gradient(135deg, #0ea5e9, #22c55e); /* cyan-green */
+}
+
+/* admin */
+.role-admin {
+    background: linear-gradient(135deg, #7c3aed, #a855f7); /* purple */
+}
+
+/* REJECT BUTTON */
+.btn-reject{
+    background-color: #dc2626;  /* modern red */
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-reject:hover{
+    background-color: #b91c1c;
+    transform: scale(1.05);
+}
+
+
+/* ===== NETFLIX STYLE THEME ===== */
+
+body {
+    background-color: #141414;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+a {
+    color: #e50914;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ff3b3b;
+}
+
+.navbar-custom {
+    background-color: #000000;
+    padding: 15px 30px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #e50914;
+}
+
+.dashboard-container {
+    padding: 40px 60px;
+}
+
+.dashboard-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.card-dark {
+    background-color: #1f1f1f;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+}
+
+.card-dark:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(229, 9, 20, 0.4);
+}
+
+.btn-netflix {
+    background-color: #e50914;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-netflix:hover {
+    background-color: #ff1f1f;
+    color: white;
+}
+
+
+/* ===== PROFILE PAGE ===== */
+
+.profile-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.profile-card {
+    background-color: #1a1a1a;
+    padding: 40px;
+    width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.5);
+    transition: 0.3s ease;
+}
+
+.profile-card:hover {
+    box-shadow: 0 0 35px rgba(229, 9, 20, 0.4);
+}
+
+.profile-title {
+    margin-bottom: 30px;
+    font-weight: 700;
+    font-size: 26px;
+}
+
+/* Fields */
+.profile-field {
+    margin-bottom: 20px;
+}
+
+.profile-field label {
+    font-size: 13px;
+    color: #aaa;
+    margin-bottom: 6px;
+    display: block;
+}
+
+/* Netflix Input */
+.netflix-input {
+    width: 100%;
+    background-color: #2a2a2a;
+    border: 1px solid #333;
+    color: #fff;
+    padding: 12px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.netflix-input:focus {
+    border-color: #e50914;
+    box-shadow: 0 0 8px rgba(229, 9, 20, 0.5);
+    outline: none;
+}
+
+/* Readonly style */
+.netflix-input[readonly] {
+    background-color: #222;
+    color: #aaa;
+}
+
+/* Update Button */
+.btn-update {
+    width: 100%;
+    background-color: #e50914;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-update:hover {
+    background-color: #ff1f1f;
+}
+
+
+/* ===== HOME SEARCH SECTION ===== */
+
+.search-section {
+    margin-top: 40px;
+}
+
+.search-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.search-bar {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.search-bar input {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* ===== JOB LAYOUT ===== */
+
+.job-layout {
+    display: flex;
+    gap: 30px;
+}
+
+.job-list-panel {
+    width: 40%;
+}
+
+.job-detail-panel {
+    width: 60%;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .job-layout {
+        flex-direction: column;
+    }
+
+    .job-list-panel,
+    .job-detail-panel {
+        width: 100%;
+    }
+}
+
+
+/* ===== JOB LIST ===== */
+
+.job-list-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.job-card {
+    background-color: #1c1c1c;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    border: 1px solid #2a2a2a;
+}
+/* Clearer hover effect for job cards */
+.job-card:hover {
+    transform: translateY(-2px) scale(1.02);
+    border-color: #ff1f1f;
+    box-shadow: 0 8px 25px rgba(229, 9, 20, 0.45);
+    background-color: #1f1f1f;
+}
+
+/* More visible active/selected job */
+.active-job {
+    border: 2px solid #e50914;
+    box-shadow: 0 0 0 2px rgba(229, 9, 20, 0.4), 0 10px 30px rgba(229, 9, 20, 0.5);
+    background: linear-gradient(180deg, #1f1f1f, #161616);
+}
+
+.job-title {
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.job-meta {
+    font-size: 13px;
+    color: #aaa;
+}
+
+/* No jobs message */
+.no-jobs {
+    color: #888;
+    margin-top: 20px;
+}
+
+/* ===== PAGINATION ===== */
+
+.pagination-container {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.pagination-container button {
+    background-color: #1f1f1f;
+    border: 1px solid #333;
+    color: #fff;
+    padding: 6px 15px;
+    margin: 0 10px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.pagination-container button:hover:not(:disabled) {
+    background-color: #e50914;
+}
+
+.pagination-container button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+td, th {
+    color: #000000 !important;
+}
+
+.admin-table td,
+.admin-table th {
+    color: #000000 !important;
+}
+
+/* Force approved status to be green */
+/* Approved status pill (like your screenshot) */
+.status-approved {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: #ffffff !important;
+    padding: 6px 14px;
+    border-radius: 999px;   /* pill shape */
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+    text-transform: lowercase; /* makes it look like: approved */
+}
+
+/* Optional: subtle glow on hover */
+.status-approved:hover {
+    box-shadow: 0 0 10px rgba(34, 197, 94, 0.6);
+}
